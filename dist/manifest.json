@@ -1,0 +1,11 @@
+{
+	"id": "regex-note-view",
+	"name": "Regex Note View",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Demonstrates some of the capabilities of the Obsidian API.",
+	"author": "Abdulrahman alwesabi",
+	"authorUrl": "https://github.com/WallySa7",
+	"fundingUrl": "https://obsidian.md/pricing",
+	"isDesktopOnly": false
+}
